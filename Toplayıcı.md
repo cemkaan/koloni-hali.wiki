@@ -7,7 +7,8 @@ Telit GL865 GSM Dual 110 ₺ liralık bir çözüm gibi görünüyor.
 [Mega için 6 x 1.5V AA kutusu](https://tr.aliexpress.com/item/5-X-New-6-x-1-5V-AA-2A-CELL-Battery-Batteries-Holder-Storage-Box-9V/32649993291.html?isOrigTitle=true)
 
 ## Wi-Fi
-
+Elbette yakında bağlanabileceğimiz bir wifi olduğu zaman 300₺ daha ucuza geliyor.
+Kullanılacak sistem 100 m yakında router adsl modeme bile bağlanabiliyor.
 ESP8266 ESP-201 
 
 ## Solar Mega
