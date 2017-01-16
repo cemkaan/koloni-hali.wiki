@@ -9,6 +9,8 @@ Telit GL865 GSM Dual 110 ₺ liralık bir çözüm gibi görünüyor.
 ## Solar Mega
 **Güneş enerjisi ile megayı açıp kapatacak güç kaynağı fikirleri burada yer alabilir.**
 
+[9v Sonal panel](https://tr.aliexpress.com/item/2w-9v-solar-panels-solar-glue-plate-solar-small-plate-quality-DIY-solar-cells-kits/32615342328.html)
+
 [Arduino MEGA 2W güneş paneli](https://tr.aliexpress.com/item/High-Quality-universal-12V-2W-160mA-Polycrystalline-Silicon-Solar-Panel-Module-Cells-for-Phones-Charger-DC/32655680874.html)
 
 [2W solar panel](https://www.sparkfun.com/products/13781)
@@ -16,5 +18,6 @@ Telit GL865 GSM Dual 110 ₺ liralık bir çözüm gibi görünüyor.
 [solar adaptasyon anlatımı](https://www.cooking-hacks.com/documentation/tutorials/arduino-solar/)
 
 [Başka bir anlatım](https://learn.adafruit.com/usb-dc-and-solar-lipoly-charger)
+
 
 
