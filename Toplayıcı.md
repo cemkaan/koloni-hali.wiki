@@ -6,6 +6,10 @@ Telit GL865 GSM Dual 110 ₺ liralık bir çözüm gibi görünüyor.
 
 [Mega için 6 x 1.5V AA kutusu](https://tr.aliexpress.com/item/5-X-New-6-x-1-5V-AA-2A-CELL-Battery-Batteries-Holder-Storage-Box-9V/32649993291.html?isOrigTitle=true)
 
+## Wi-Fi
+
+ESP8266 ESP-201 
+
 ## Solar Mega
 **Güneş enerjisi ile megayı açıp kapatacak güç kaynağı fikirleri burada yer alabilir.**
 
