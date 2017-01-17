@@ -1,0 +1,1 @@
+[Cem Kaan KÖSALI](http://www.xn--cemkaanksal-yfb48e.com.tr/)
