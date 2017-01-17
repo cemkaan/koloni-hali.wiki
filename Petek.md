@@ -9,5 +9,5 @@ Peteğin amacı Ham Sıcaklıkları ve Ağırlığı göstermek değil, toplanan
 **Ör**: Varsayılan olarak eklenen bazı alarm özellikleri sayesinde ağırlık yükseldiğinde cep telefonuna anlamlı bildirimler göndererek arıcıya işlenmiş veri ulaştırır.
 ##  Son iki gündür kolonilerinizden toplanan verilere göre bildirim örneği: 
 > Esenköy Arılığınızdaki Bal akımı başlamış görünüyor..
-
-> Esenköy arılığınızdaki 3 koloni 2 gün önce verdiğiniz besini bitirmiş görünüyor.
+> Esadiye Arılığınızdaki 3 koloni 2 gün önce verdiğiniz besini bitirmiş görünüyor.
+> Esenköy Arılığınızdaki 4 Kovan öğlen saatlerinde aşırı sıcak ve nemli.
