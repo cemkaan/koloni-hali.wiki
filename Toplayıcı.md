@@ -1,3 +1,5 @@
+##TEK BİR SENSÖR YETERLİ
+[Atmosferik basınç ve Isı ölçümü yeterli olacak](https://www.adafruit.com/products/992)
 ## GPRS
 **Toplayıcı için GPRS fikirlerini burada toplanabilir.**
 
