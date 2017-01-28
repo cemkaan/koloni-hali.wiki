@@ -1,8 +1,8 @@
 ##Petek
-Amazon AWS servisi üzerinde kurulu Emoncms docker container kullanılarak verilerin değerlendirilmesi ve analizi.
+**Kovanlardan toplanan verilerin değerlendirilmesi ve analizi.**
+Amazon AWS servisi üzerinde kurulu Emoncms docker container kullanmak yerine kendi sistemimi geliştiriyorum.
 
-
-Peteğin amacı Ham Sıcaklıkları ve Ağırlığı göstermek değil, toplanan verileri anlamlandırabilmek için analiz yapmak ve uyarı sistemleri oluşturmaktır.
+> Peteğin amacı Ham Sıcaklıkları ve Ağırlığı göstermek değil, toplanan verileri anlamlandırabilmek için analiz yapmak ve uyarı sistemleri oluşturmaktır.
 
 ---
 
